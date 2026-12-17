@@ -1,7 +1,7 @@
 <!-- Modified by Codex - 2026-12-17 -->
 # 隐私政策 / Privacy Policy
 
-斗破牙门 · Inkhand
+Pairbreak
 2026-12-17
 com.hongzeng.doudizhu
 doupoqiankun@126.com
@@ -12,11 +12,11 @@ doupoqiankun@126.com
 
 ### 游戏与存档
 
-《斗破牙门》是单人卡牌游戏，无需注册游戏账号。冒险存档、残局进度、设置、成就和部分使用计数保存在设备上。我们使用系统钥匙串缓存已购权益。游戏不向开发者自建的云存档服务上传完整存档。
+《Pairbreak》是单人卡牌游戏，无需注册游戏账号。冒险存档、残局进度、设置、成就和部分使用计数保存在设备上。我们使用系统钥匙串缓存已购权益。游戏不向开发者自建的云存档服务上传完整存档。
 
 ### 游戏数据与诊断
 
-应用使用 Google Analytics for Firebase 了解玩家如何使用冒险、残局和购买功能。事件可能包括关卡进度、分数、解题结果、打开购买页的入口、购买与恢复状态、商品编号、金额、币种、购买次数和累计消费区间。
+应用使用 Google Analytics for Firebase 了解玩家如何使用试玩教学、冒险、残局和购买功能。事件可能包括关卡进度、分数、解题结果、打开购买页的入口、购买与恢复状态、商品编号、金额、币种、购买次数和累计消费区间。
 
 Firebase Crashlytics 处理崩溃堆栈和诊断记录，帮助我们定位故障。Firebase Remote Config 用于获取游戏配置。这些服务可能处理应用实例或安装标识符、设备型号、系统和应用版本。Analytics 可根据经过遮蔽的 IP 地址推断大致地区。同一安装产生的事件可能通过标识符关联。
 
@@ -46,11 +46,11 @@ This policy covers the game with App Store ID 6764772363. Names and features may
 
 ### Playing and saving progress
 
-Inkhand is a single-player card game. You can play without a game account. Adventure saves, puzzle progress, settings, achievements and some usage counters stay on your device. The system Keychain caches purchase entitlements. We do not operate a cloud service for your complete game saves.
+Pairbreak is a single-player card game. You can play without a game account. Adventure saves, puzzle progress, settings, achievements and some usage counters stay on your device. The system Keychain caches purchase entitlements. We do not operate a cloud service for your complete game saves.
 
 ### Gameplay and diagnostics
 
-We use Google Analytics for Firebase to understand how players use adventures, puzzles and the purchase screen. Events may include floor progress, scores, puzzle results, how you reached the purchase screen, purchase and restore status, product ID, amount, currency, purchase count and total spending range.
+We use Google Analytics for Firebase to understand how players use practice hands, adventures, puzzles and the purchase screen. Events may include floor progress, scores, puzzle results, how you reached the purchase screen, purchase and restore status, product ID, amount, currency, purchase count and total spending range.
 
 Firebase Crashlytics processes crash traces and diagnostics to help us fix bugs. Firebase Remote Config delivers game settings. These services may process app instance or installation identifiers, device model, OS version and app version. Analytics may infer a general region from a masked IP address. Identifiers can link events from the same installation.
 

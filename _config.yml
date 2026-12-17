@@ -1,6 +1,5 @@
 # Modified by Codex - 2026-12-17
-title: "斗破牙门 · Inkhand"
-description: "隐私政策与技术支持 / Privacy Policy and Support"
-# Keep the GitHub-readable policy from competing with the static home page.
+title: "Pairbreak"
+description: "Privacy Policy and Support"
 exclude:
   - index.md
